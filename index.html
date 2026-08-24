@@ -1,249 +1,593 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <title>FW</title>
-</head>
-<body>
-    <!-- Header -->
-    <header class="header">
-        <img src="images/header-image2.jpg" class="img-fix" alt="">
-
-        <!-- Navbar -->
-        <nav class="navbar">
-            <div class="container">
-                <h1 class="logo lg-heading text-green">FW</h1>
-                <input type="checkbox" id="menu-toggle">
-                <div class="hamburger-lines">
-                    <span class="line line1"></span>
-                    <span class="line line2"></span>
-                    <span class="line line3"></span>
-                </div>
-                <ul class="nav-items" id="main-nav-items">
-                    <li><a href="#" class="text-green-hover text-dark">Home</a></li>
-                    <li><a href="#about" class="text-green-hover text-dark">About</a></li>
-                    <li><a href="#category" class="text-green-hover text-dark">Category</a></li>
-                    <li><a href="#menu" class="text-green-hover text-dark">Menu</a></li>
-                    <li><a href="#testimonial" class="text-green-hover text-dark">Testimonial</a></li>
-                    <li><a href="#contact" class="text-green-hover text-dark">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-
-        <!-- Header Content -->
-        <div class="header-content">
-            <h2 class="sm-heading text-center text-green">EAT RIGHT FOOD</h2>
-            <p class="normal-text text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-            <a href="#" class="sm-text bg-green text-light">MENU</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Farmwise — a farm-to-table kitchen serving honest, seasonal food."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Farmwise — Eat Right Food</title>
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <span class="loader-mark">FW</span>
+      <div class="loader-bar"><span></span></div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true">
+      <span></span>
+    </div>
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+    <header class="header" id="home">
+      <div class="header-media" id="parallax-media">
+        <img src="images/header-image2.jpg" class="img-fix" alt="" />
+      </div>
+      <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+          <a href="#home" class="logo">
+            <span class="logo-mark">FW</span>
+            <span class="logo-tag">farmwise</span>
+          </a>
+          <input type="checkbox" id="menu-toggle" aria-label="Toggle menu" />
+          <label for="menu-toggle" class="hamburger-lines" aria-hidden="true">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+          </label>
+          <ul class="nav-items" id="main-nav-items">
+            <li><a href="#about" data-nav="about">About</a></li>
+            <li><a href="#counters" data-nav="counters">Impact</a></li>
+            <li><a href="#category" data-nav="category">Produce</a></li>
+            <li><a href="#menu" data-nav="menu">Menu</a></li>
+            <li><a href="#testimonial" data-nav="testimonial">Reviews</a></li>
+            <li><a href="#contact" data-nav="contact">Visit</a></li>
+          </ul>
         </div>
+      </nav>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>fresh basil</span><span>•</span><span>heirloom tomato</span
+          ><span>•</span> <span>cold-pressed olive oil</span><span>•</span
+          ><span>wild honey</span><span>•</span> <span>stone-ground grain</span
+          ><span>•</span><span>garden greens</span><span>•</span>
+          <span>fresh basil</span><span>•</span><span>heirloom tomato</span
+          ><span>•</span> <span>cold-pressed olive oil</span><span>•</span
+          ><span>wild honey</span><span>•</span> <span>stone-ground grain</span
+          ><span>•</span><span>garden greens</span><span>•</span>
+        </div>
+      </div>
+
+      <div class="header-content">
+        <p class="eyebrow eyebrow-light">Farm to fork since 2015</p>
+        <h1 class="hero-heading">Eat well.<br /><em>Live wild.</em></h1>
+        <p class="hero-text">
+          Honest plates built from what's in season, sourced from growers we
+          know by name.
+        </p>
+        <a href="#menu" class="btn btn-primary magnetic">See the menu</a>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to content">
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
     </header>
 
-    <!-- Section One -->
+    <div class="divider divider-cream-to-paper" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+        <path
+          d="M0,30 C150,60 350,0 600,30 C850,60 1050,0 1200,30 L1200,60 L0,60 Z"
+        ></path>
+      </svg>
+    </div>
+
     <section class="section-one" id="about">
-        <div class="container">
-            <article class="section-one-article">
-                <dt class="sm-heading">We've been Making Healthy Food for Last 10 Years</dt>
-                <dd class="normal-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam quasi voluptates, omnis, nulla at repudiandae facilis corrupti perferendis natus amet obcaecati aliquam magni odit vel quibusdam! Eaque fugiat tempore eius dolorem voluptates enim maiores nulla illo corrupti aliquid quam quis laborum, nemo facere velit consequatur possimus soluta! Pariatur debitis laboriosam in magnam tenetur consectetur cum numquam corporis, facere sint maiores fugiat ea illum veniam dignissimos porro iusto, accusamus odit molestias itaque assumenda cumque dolore voluptatum! Ea esse quod doloremque voluptas quas aut ipsum dicta eligendi, saepe nihil provident et odio dolor, unde, vel illum veniam consectetur nam. Dolore voluptates aperiam recusandae suscipit sequi adipisci, similique quaerat, enim neque aliquam tenetur doloribus ab perspiciatis aspernatur blanditiis rerum, dolor eum iste nesciunt!</dd>
-            </article>
-            <figure class="section-one-img">
-                <img src="images/about-photo.jpg" class="img-fix" alt="">
-            </figure>
-        </div>
+      <div class="container section-one-inner">
+        <figure
+          class="section-one-img"
+          data-aos="fade-right"
+          data-aos-duration="900"
+        >
+          <img
+            src="images/about-photo.jpg"
+            class="img-fix"
+            alt="Chef preparing a seasonal dish"
+          />
+          <span class="badge-stamp">10 yrs<br />rooted</span>
+        </figure>
+        <article
+          class="section-one-article"
+          data-aos="fade-left"
+          data-aos-duration="900"
+          data-aos-delay="150"
+        >
+          <p class="eyebrow">Our story</p>
+          <h2 class="heading">We've been cooking honest food for ten years</h2>
+          <p class="body-text">
+            Farmwise started as a single market stall selling soup out of a farm
+            trailer. A decade on, the kitchen has grown, but the rule hasn't
+            changed: nothing goes on the plate that we wouldn't hand to our own
+            family. We work directly with growers within a day's drive, plan the
+            menu around what's ready to pick, and cook it simply enough that the
+            ingredient still does the talking.
+          </p>
+          <a href="#counters" class="text-link"
+            >See our impact <i class="fa-solid fa-arrow-down"></i
+          ></a>
+        </article>
+      </div>
     </section>
 
-    <!-- Section Two -->
+    <section class="section-counters" id="counters">
+      <div class="container">
+        <div class="counter-grid">
+          <div class="counter-card" data-aos="zoom-in" data-aos-delay="0">
+            <i class="fa-solid fa-seedling counter-icon"></i>
+            <span class="counter-num" data-target="10" data-suffix="+">0</span>
+            <span class="counter-label">Years open</span>
+          </div>
+          <div class="counter-card" data-aos="zoom-in" data-aos-delay="100">
+            <i class="fa-solid fa-tractor counter-icon"></i>
+            <span class="counter-num" data-target="40" data-suffix="+">0</span>
+            <span class="counter-label">Local growers</span>
+          </div>
+          <div class="counter-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="fa-solid fa-bowl-food counter-icon"></i>
+            <span class="counter-num" data-target="120" data-suffix="+">0</span>
+            <span class="counter-label">Seasonal dishes</span>
+          </div>
+          <div class="counter-card" data-aos="zoom-in" data-aos-delay="300">
+            <i class="fa-solid fa-heart counter-icon"></i>
+            <span class="counter-num" data-target="5000" data-suffix="+"
+              >0</span
+            >
+            <span class="counter-label">Happy diners</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section-two" id="category">
-        <div class="container">
-            <h2 class="sm-heading text-center text-green">TYPES OF FOOD</h2>
-            <div class="section-two-img">
-                <figure class="section-two-img">
-                    <img src="images/food1.jpg" class="img-fix" alt="">
-                    <div class="overlay">
-                        <div class="overlay-center">
-                            <p class="lg-text text-light">THIS IS FRUITS</p>
-                            <a href="#" class="sm-text text-light bg-green">LEARN MORE</a>
-                        </div>
-                    </div>
-                </figure>
-                <figure class="section-two-img">
-                    <img src="images/food2.jpg" class="img-fix" alt="">
-                    <div class="overlay">
-                        <div class="overlay-center">
-                            <p class="lg-text text-light">THIS IS FRUITS</p>
-                            <a href="#" class="sm-text text-light bg-green">LEARN MORE</a>
-                        </div>
-                    </div>
-                </figure>
-                <figure class="section-two-img">
-                    <img src="images/food3.jpg" class="img-fix" alt="">
-                    <div class="overlay">
-                        <div class="overlay-center">
-                            <p class="lg-text text-light">THIS IS FRUITS</p>
-                            <a href="#" class="sm-text text-light bg-green">LEARN MORE</a>
-                        </div>
-                    </div>
-                </figure>
+      <div class="container">
+        <p class="eyebrow text-center" data-aos="fade-up">What we grow with</p>
+        <h2 class="heading text-center" data-aos="fade-up" data-aos-delay="100">
+          Three things every dish starts from
+        </h2>
+        <div class="section-two-grid">
+          <figure
+            class="crate-card tilt-card"
+            data-aos="fade-up"
+            data-aos-delay="0"
+          >
+            <img
+              src="images/food1.jpg"
+              class="img-fix"
+              alt="Fresh seasonal fruit"
+            />
+            <div class="crate-tag">
+              <span class="crate-index">01</span>
+              <p class="crate-title">Orchard fruit</p>
+              <p class="crate-copy">
+                Picked ripe, never shipped early — it shows in every dessert and
+                juice.
+              </p>
+              <a href="#menu" class="crate-link"
+                >See dishes <i class="fa-solid fa-arrow-right"></i
+              ></a>
             </div>
+          </figure>
+          <figure
+            class="crate-card tilt-card"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            <img
+              src="images/food2.jpg"
+              class="img-fix"
+              alt="Fresh garden greens"
+            />
+            <div class="crate-tag">
+              <span class="crate-index">02</span>
+              <p class="crate-title">Garden greens</p>
+              <p class="crate-copy">
+                Cut the morning of service from three nearby smallholder plots.
+              </p>
+              <a href="#menu" class="crate-link"
+                >See dishes <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </figure>
+          <figure
+            class="crate-card tilt-card"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <img
+              src="images/food3.jpg"
+              class="img-fix"
+              alt="Whole grains and pulses"
+            />
+            <div class="crate-tag">
+              <span class="crate-index">03</span>
+              <p class="crate-title">Whole grains</p>
+              <p class="crate-copy">
+                Stone-ground and slow-cooked, the base of every bowl on the
+                menu.
+              </p>
+              <a href="#menu" class="crate-link"
+                >See dishes <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </figure>
         </div>
+      </div>
     </section>
 
-    <!-- Section Three -->
+    <div class="divider divider-paper-to-pine" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+        <path
+          d="M0,30 C150,0 350,60 600,30 C850,0 1050,60 1200,30 L1200,60 L0,60 Z"
+        ></path>
+      </svg>
+    </div>
+
     <section class="section-three" id="menu">
-        <div class="container">
-            <h2 class="sm-heading text-center text-green">FOOD MENU</h2>
-            <div class="section-three-foods">
-                <article>
-                    <figure>
-                        <img src="images/food-menu1.jpg" class="img-fix" alt="">
-                    </figure>
-                    <div class="article-content">
-                        <dt class="lg-text">Food Munu Item 1</dt>
-                        <dd class="sm-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, natus.</dd>
-                        <p class="sm-text text-green">price: Rs. 300</p>
-                    </div>
-                </article>
-                <article>
-                    <figure>
-                        <img src="images/food-menu2.jpg" class="img-fix" alt="">
-                    </figure>
-                    <div class="article-content">
-                        <dt class="lg-text">Food Munu Item 2</dt>
-                        <dd class="sm-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, natus.</dd>
-                        <p class="sm-text text-green">price: Rs. 300</p>
-                    </div>
-                </article>
-            </div>
-            <div class="section-three-foods">
-                <article>
-                    <figure>
-                        <img src="images/food-menu3.jpg" class="img-fix" alt="">
-                    </figure>
-                    <div class="article-content">
-                        <dt class="lg-text">Food Munu Item 3</dt>
-                        <dd class="sm-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, natus.</dd>
-                        <p class="sm-text text-green">price: Rs. 300</p>
-                    </div>
-                </article>
-                <article>
-                    <figure>
-                        <img src="images/food-menu4.jpg" class="img-fix" alt="">
-                    </figure>
-                    <div class="article-content">
-                        <dt class="lg-text">Food Munu Item 4</dt>
-                        <dd class="sm-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, natus.</dd>
-                        <p class="sm-text text-green">price: Rs. 300</p>
-                    </div>
-                </article>
-            </div>
-            <div class="section-three-foods">
-                <article>
-                    <figure>
-                        <img src="images/food-menu5.jpg" class="img-fix" alt="">
-                    </figure>
-                    <div class="article-content">
-                        <dt class="lg-text">Food Munu Item 5</dt>
-                        <dd class="sm-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, natus.</dd>
-                        <p class="sm-text text-green">price: Rs. 300</p>
-                    </div>
-                </article>
-                <article>
-                    <figure>
-                        <img src="images/food-menu6.jpg" class="img-fix" alt="">
-                    </figure>
-                    <div class="article-content">
-                        <dt class="lg-text">Food Munu Item 6</dt>
-                        <dd class="sm-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, natus.</dd>
-                        <p class="sm-text text-green">price: Rs. 300</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section Four -->
-    <section class="section-four" id="testimonial">
-        <div class="container">
-            <h2 class="sm-heading text-center">What Our Customer Say</h2>
-            <div class="section-four-customers">
-                <div class="section-four-customer">
-                    <div class="stars lg-text">
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="sm-text text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus dicta sed voluptatem voluptatibus. Odit, perspiciatis!</p>
-                    <figure>
-                        <img src="images/male-photo1.jpg" class="img-fix" alt="">
-                    </figure>
-                    <p class="sm-text text-center">Kamran Arain</p>
-                </div>
-                <div class="section-four-customer">
-                    <div class="stars lg-text">
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="sm-text text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus dicta sed voluptatem voluptatibus. Odit, perspiciatis!</p>
-                    <figure>
-                        <img src="images/male-photo2.jpg" class="img-fix" alt="">
-                    </figure>
-                    <p class="sm-text text-center">Kashan Rajpoot</p>
-                </div>
-                <div class="section-four-customer">
-                    <div class="stars lg-text">
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="sm-text text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus dicta sed voluptatem voluptatibus. Odit, perspiciatis!</p>
-                    <figure>
-                        <img src="images/male-photo3.jpg" class="img-fix" alt="">
-                    </figure>
-                    <p class="sm-text text-center">Samran Veritas</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section Five -->
-    <section class="section-five" id="contact">
-        <div class="contactus container">
+      <div class="container">
+        <p class="eyebrow text-center" data-aos="fade-up">Today's harvest</p>
+        <h2
+          class="heading text-center text-light"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          Food menu
+        </h2>
+        <div class="ticket-grid">
+          <article
+            class="ticket tilt-card"
+            data-aos="flip-left"
+            data-aos-delay="0"
+          >
             <figure>
-                <img src="images/restraunt-image.jpg" class="img-fix" alt="">
+              <img
+                src="images/food-menu1.jpg"
+                class="img-fix"
+                alt="Quinoa buddha bowl"
+              />
             </figure>
-            <form>
-                <h2 class="sm-heading">Contact Us</h2>
-                <div class="fields">
-                    <label for="name" class="sm-text">Name</label>
-                    <input type="text" id="name" name="text">
-                </div>
-                <div class="fields">
-                    <label for="email" class="sm-text">Email</label>
-                    <input type="email" id="email" name="email">
-                </div>
-                <div class="field-text-area">
-                    <label for="message" class="sm-text">Message</label>
-                    <textarea name="message" id="message"></textarea>
-                </div>
-                <button class="bg-green text-light">Submit</button>
-            </form>
+            <div class="ticket-body">
+              <h3>Quinoa Buddha Bowl</h3>
+              <p>
+                Roasted vegetables, chickpeas and tahini over stone-ground
+                quinoa.
+              </p>
+            </div>
+            <span class="price-stamp">Rs. 300</span>
+          </article>
+          <article
+            class="ticket tilt-card"
+            data-aos="flip-left"
+            data-aos-delay="100"
+          >
+            <figure>
+              <img
+                src="images/food-menu2.jpg"
+                class="img-fix"
+                alt="Grilled salmon salad"
+              />
+            </figure>
+            <div class="ticket-body">
+              <h3>Grilled Salmon Salad</h3>
+              <p>
+                Char-grilled salmon, garden greens, citrus and a light herb
+                dressing.
+              </p>
+            </div>
+            <span class="price-stamp">Rs. 300</span>
+          </article>
+          <article
+            class="ticket tilt-card"
+            data-aos="flip-left"
+            data-aos-delay="200"
+          >
+            <figure>
+              <img
+                src="images/food-menu3.jpg"
+                class="img-fix"
+                alt="Avocado toast deluxe"
+              />
+            </figure>
+            <div class="ticket-body">
+              <h3>Avocado Toast Deluxe</h3>
+              <p>
+                Sourdough, smashed avocado, chili flakes and a soft poached egg.
+              </p>
+            </div>
+            <span class="price-stamp">Rs. 300</span>
+          </article>
+          <article
+            class="ticket tilt-card"
+            data-aos="flip-left"
+            data-aos-delay="0"
+          >
+            <figure>
+              <img
+                src="images/food-menu4.jpg"
+                class="img-fix"
+                alt="Berry protein bowl"
+              />
+            </figure>
+            <div class="ticket-body">
+              <h3>Berry Protein Bowl</h3>
+              <p>Mixed berries, granola and yoghurt with wild honey drizzle.</p>
+            </div>
+            <span class="price-stamp">Rs. 300</span>
+          </article>
+          <article
+            class="ticket tilt-card"
+            data-aos="flip-left"
+            data-aos-delay="100"
+          >
+            <figure>
+              <img
+                src="images/food-menu5.jpg"
+                class="img-fix"
+                alt="Mediterranean wrap"
+              />
+            </figure>
+            <div class="ticket-body">
+              <h3>Mediterranean Wrap</h3>
+              <p>Falafel, hummus and pickled vegetables in a warm flatbread.</p>
+            </div>
+            <span class="price-stamp">Rs. 300</span>
+          </article>
+          <article
+            class="ticket tilt-card"
+            data-aos="flip-left"
+            data-aos-delay="200"
+          >
+            <figure>
+              <img
+                src="images/food-menu6.jpg"
+                class="img-fix"
+                alt="Roasted veggie power plate"
+              />
+            </figure>
+            <div class="ticket-body">
+              <h3>Roasted Veggie Plate</h3>
+              <p>
+                Seasonal root vegetables roasted with rosemary and sea salt.
+              </p>
+            </div>
+            <span class="price-stamp">Rs. 300</span>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Footer -->
+    <section class="section-four" id="testimonial">
+      <div class="container">
+        <p class="eyebrow text-center" data-aos="fade-up">Word of mouth</p>
+        <h2 class="heading text-center" data-aos="fade-up" data-aos-delay="100">
+          What our customers say
+        </h2>
+
+        <div
+          class="carousel"
+          id="testimonial-carousel"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="carousel-track" id="carousel-track">
+            <div class="carousel-slide">
+              <div class="section-four-customer">
+                <i class="fa-solid fa-quote-left quote-mark"></i>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="quote-text">
+                  The quinoa bowl has been the same brilliant since the day they
+                  opened it. Every visit tastes like the ingredients were picked
+                  that morning.
+                </p>
+                <figure>
+                  <img
+                    src="images/male-photo1.jpg"
+                    class="img-fix"
+                    alt="Kamran Arain"
+                  />
+                </figure>
+                <p class="customer-name">Kamran Arain</p>
+                <p class="customer-role">Regular, three years</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="section-four-customer">
+                <i class="fa-solid fa-quote-left quote-mark"></i>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="quote-text">
+                  First place I've found that treats a salad like a main course.
+                  The salmon dish is worth the trip on its own.
+                </p>
+                <figure>
+                  <img
+                    src="images/male-photo2.jpg"
+                    class="img-fix"
+                    alt="Kashan Rajpoot"
+                  />
+                </figure>
+                <p class="customer-name">Kashan Rajpoot</p>
+                <p class="customer-role">Weekend regular</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="section-four-customer">
+                <i class="fa-solid fa-quote-left quote-mark"></i>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="quote-text">
+                  Small menu, but everything on it is done properly. Staff will
+                  tell you exactly where the vegetables came from if you ask.
+                </p>
+                <figure>
+                  <img
+                    src="images/male-photo3.jpg"
+                    class="img-fix"
+                    alt="Samran Veritas"
+                  />
+                </figure>
+                <p class="customer-name">Samran Veritas</p>
+                <p class="customer-role">First-time visitor</p>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-arrow carousel-prev"
+            id="carousel-prev"
+            aria-label="Previous review"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button
+            class="carousel-arrow carousel-next"
+            id="carousel-next"
+            aria-label="Next review"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-five" id="contact">
+      <div class="container contactus">
+        <figure class="contact-figure" data-aos="fade-right">
+          <img
+            src="images/restraunt-image.jpg"
+            class="img-fix"
+            alt="Farmwise dining room"
+          />
+          <div class="contact-figure-overlay">
+            <p class="eyebrow">Come by</p>
+            <p class="contact-detail">
+              <i class="fa-solid fa-location-dot"></i> 12 Market Lane, Karachi
+            </p>
+            <p class="contact-detail">
+              <i class="fa-solid fa-clock"></i> 9am – 11pm, daily
+            </p>
+            <p class="contact-detail">
+              <i class="fa-solid fa-phone"></i> +92 300 0000000
+            </p>
+          </div>
+        </figure>
+        <form id="contact-form" novalidate data-aos="fade-left">
+          <p class="eyebrow">Get in touch</p>
+          <h2 class="heading">Send us a message</h2>
+          <div class="fields">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your full name"
+              required
+            />
+          </div>
+          <div class="fields">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@email.com"
+              required
+            />
+          </div>
+          <div class="field-text-area">
+            <label for="message">Message</label>
+            <textarea
+              name="message"
+              id="message"
+              placeholder="What would you like to tell us?"
+              required
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary magnetic"
+            id="submit-btn"
+          >
+            Send message
+          </button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+
     <footer>
-        <p class="lg-text text-center text-green">Copy right : 2025 || Develop by : Samran Veritas</p>
+      <div class="container footer-inner">
+        <a href="#home" class="logo logo-footer">
+          <span class="logo-mark">FW</span>
+          <span class="logo-tag">farmwise</span>
+        </a>
+        <ul class="footer-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Visit</a></li>
+        </ul>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Facebook"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <p class="sm-text text-center footer-copy">
+        © 2025 Farmwise · Built by Muhammad Samran (codediamond.dev)
+      </p>
     </footer>
 
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
     <script src="js/script.js"></script>
-</body>
+  </body>
 </html>
