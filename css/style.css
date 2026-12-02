@@ -1049,6 +1049,44 @@ footer {
   background: var(--pine);
 }
 
+
+/* Farmwise — Developer Copyright Credit */
+.footer-credit {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.footer-credit-link {
+  color: var(--mustard);
+  font-weight: 600;
+  text-decoration: none;
+  text-underline-offset: 4px;
+  transition: color 0.25s ease;
+}
+
+.footer-credit-link:hover {
+  color: var(--paper);
+  text-decoration: underline;
+}
+
+.footer-credit-link:focus-visible {
+  outline: 2px solid var(--mustard);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (max-width: 640px) {
+  .footer-credit {
+    padding: 0 12px;
+    font-size: 11px;
+  }
+}
+
+
 @media (max-width: 900px) {
   .container {
     padding: 0 2.4rem;
